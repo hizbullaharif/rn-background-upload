@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <!-- Internet permission for uploading files -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    
+    <!-- Foreground service permissions for background uploads -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    
+    <!-- Notification permission for Android 13+ (API 33+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    
+    <!-- Wake lock to keep upload running (optional, but recommended) -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+</manifest>

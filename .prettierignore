@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+
+# server folder
+server/
+**/server/
+
+# other common ignores
+build/
+dist/
+coverage/
+*.log
