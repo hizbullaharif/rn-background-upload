@@ -1,5 +1,6 @@
 # rn-background-upload
-
+re-wrote this package https://github.com/Vydia/react-native-background-upload
+ 
 A robust, high-performance background upload library for React Native (iOS and Android). Built with the **New Architecture (Turbo Modules)** for maximum efficiency and future-proof compatibility.
 
 ## Features
